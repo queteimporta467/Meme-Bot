@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171326">
+  <meta name="description" content="Meme Bot: moderación y diversión para tu servidor de Discord.">
+  <title>Meme Bot | Discord</title>
+  <style>
+    :root { color-scheme: dark; --bg:#100d19; --panel:#1b1628; --purple:#8755e8; --lav:#c5a9ff; --muted:#c5bdd4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:#fff; background:radial-gradient(ellipse at 50% 0%,#38245e 0%,var(--bg) 55%); min-height:100vh; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1050px,92%); margin:auto; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:24px 0; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:850; font-size:1.15rem; letter-spacing:.04em; }
+    .logo { width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#a77bff,#6336bd);font-size:25px;box-shadow:0 8px 28px #7546cf55; }
+    .pill { color:#d9c9ff; border:1px solid #795bb0; background:#251b38; border-radius:99px; padding:8px 13px; font-size:.82rem; }
+    .hero { text-align:center; padding:76px 0 60px; }
+    .eyebrow { color:var(--lav); font-weight:750; letter-spacing:.14em; text-transform:uppercase; font-size:.78rem; }
+    h1 { font-size:clamp(2.7rem,8vw,5.3rem); line-height:1.02; margin:18px 0; letter-spacing:-.055em; }
+    h1 span { color:#b99aff; }
+    .lead { color:var(--muted); font-size:1.12rem; line-height:1.7; max-width:650px; margin:0 auto 28px; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:13px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 21px; border-radius:13px; font-weight:800; transition:transform .15s,filter .15s; }
+    .btn:hover { transform:translateY(-2px); filter:brightness(1.12); }
+    .primary { background:linear-gradient(135deg,#986bfa,#7040ce); box-shadow:0 10px 30px #7546cf55; }
+    .secondary { border:1px solid #6f5b91; background:#211a30; }
+    section { padding:32px 0 55px; }
+    .section-title { text-align:center; font-size:1.8rem; margin:0 0 9px; }
+    .section-sub { color:var(--muted); text-align:center; margin:0 0 25px; }
+    .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .card { background:linear-gradient(160deg,#241d34,#191423); border:1px solid #3b304e; border-radius:17px; padding:20px; }
+    .cmd { color:#c7aaff; font-weight:850; font-size:1.12rem; }
+    .card p { color:var(--muted); margin:8px 0 0; font-size:.94rem; }
+    .status { max-width:680px; margin:0 auto; text-align:center; background:#1c1728; border:1px solid #493765; border-radius:18px; padding:23px; }
+    .status strong { color:#d0b8ff; }
+    footer { border-top:1px solid #33283f; color:#a99eb9; text-align:center; padding:24px 0 35px; font-size:.9rem; }
+    @media(max-width:700px) { .hero{padding:54px 0 42px}.cards{grid-template-columns:repeat(2,1fr)} header{padding:17px 0} }
+    @media(max-width:420px) { .cards{grid-template-columns:1fr}.pill{font-size:.72rem} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#"><span class="logo">🤖</span><span>MEME BOT</span></a>
+      <span class="pill">BOT DE DISCORD</span>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="eyebrow">Tu compañero para Discord</div>
+        <h1>¡Dale más vida<br>a tu <span>servidor!</span></h1>
+        <p class="lead">Meme Bot está en desarrollo y viene con herramientas de moderación. Estamos trabajando para añadir más funciones y comandos.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1581394699900424352&amp;permissions=76806&amp;integration_type=0&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">＋ Añadir a Discord</a>
+          <a class="btn secondary" href="https://discord.gg/d4KBucucW" target="_blank" rel="noopener">🎫 Servidor de soporte</a>
+        </div>
+      </div>
+
+      <section>
+        <h2 class="section-title">Comandos disponibles</h2>
+        <p class="section-sub">Estas son algunas de las herramientas actuales de Meme Bot.</p>
+        <div class="cards">
+          <article class="card"><div class="cmd">/purge</div><p>Borra varios mensajes del canal.</p></article>
+          <article class="card"><div class="cmd">/kick</div><p>Expulsa a un miembro del servidor.</p></article>
+          <article class="card"><div class="cmd">/ban</div><p>Banea a un miembro del servidor.</p></article>
+          <article class="card"><div class="cmd">/unban</div><p>Quita el baneo de un usuario.</p></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="status">
+          <div style="font-size:2rem;margin-bottom:8px">🚧</div>
+          <strong>Meme Bot está en desarrollo</strong>
+          <p style="color:var(--muted);line-height:1.6;margin:9px 0 0">Por ahora tiene pocos comandos. ¡Pronto llegarán nuevas funciones! Si necesitas ayuda, visita nuestro servidor de soporte en Discord.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 Meme Bot · Hecho para Discord 💜</footer>
+  </div>
+</body>
+</html>
